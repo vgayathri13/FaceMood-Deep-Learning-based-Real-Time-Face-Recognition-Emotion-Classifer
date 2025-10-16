@@ -1,4 +1,5 @@
 # FaceMood: Deep Learning-based Real-Time Face Recognition & Emotion Classifier
+#  A Project By Gayathri Vemali
 
 A comprehensive Python application that performs real-time face recognition and emotion classification using deep learning and computer vision techniques.
 
@@ -254,16 +255,6 @@ The emotion classification model is trained on the **FER2013** dataset:
 - Validation set: 3,589 images
 - Test set: 3,589 images
 
-## Contributing
-
-Contributions are welcome! Areas for improvement:
-- Add more emotion categories
-- Implement attention mechanisms
-- Add face tracking for better stability
-- Create web interface
-- Add batch processing for videos
-- Implement data augmentation strategies
-
 ## License
 
 This project is open source and available for educational purposes.
@@ -275,10 +266,5 @@ This project is open source and available for educational purposes.
 - face_recognition library by Adam Geitgey
 - TensorFlow/Keras teams
 
-## Contact
-
-For questions, issues, or suggestions, please open an issue in the repository.
-
----
 
 **Happy Face Mood Detection!**
